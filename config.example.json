@@ -1,0 +1,30 @@
+{
+  "_comment": "OGG Autonomous Monitoring Agent — Example Config (safe for GitHub)",
+  "_note": "Copy this file to config.json and fill in your real values before running",
+
+  "mailbox_name": "",
+  "folder_name": "Inbox",
+  "subject_keywords": ["OGG"],
+
+  "hours_back": 2,
+  "max_emails": 100,
+  "lag_threshold_seconds": 60,
+
+  "poll_interval_minutes": 30,
+  "escalation_cycles": 3,
+  "daily_report_hour": 8,
+
+  "send_alerts": true,
+  "send_daily_report": true,
+
+  "alert_to": "team@yourcompany.com",
+  "alert_cc": "",
+
+  "escalation_to": "manager@yourcompany.com",
+  "escalation_cc": "",
+
+  "daily_report_to": "team@yourcompany.com",
+  "daily_report_cc": "",
+
+  "output_dir": "output"
+}
